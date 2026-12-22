@@ -1,15 +1,7 @@
 [tools]
-node = "24"
-"npm:yarn" = "latest"
-
-[tasks.install]
-description = "Install packages"
-run = "yarn"
-
-[tasks.preview]
-description = "Preview article"
-run = "yarn preview"
+node = "26.15.1"
+pnpm = "12.30.1"
 
 [tasks."article:new"]
 description = "Create new article"
-run = "yarn new:a"
+run = "pnpm run new:a"

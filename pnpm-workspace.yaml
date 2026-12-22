@@ -1,0 +1,5 @@
+minimumReleaseAge: 10080
+overrides:
+  css-what@>=2.0.0 <8.1.0: 8.1.0
+  parse5@>=7.0.0 <8.1.1: 8.1.1
+saveExact: true
